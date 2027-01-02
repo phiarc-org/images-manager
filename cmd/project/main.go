@@ -6,12 +6,10 @@
 // Path /cmd/project/main.go
 // Entrypoint for Images Manager.
 
-
 package main
 
 import "fmt"
 
 func main() {
-    fmt.Println("Hello, Go!")
+	fmt.Println("Hello, Go!")
 }
-

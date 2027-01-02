@@ -1,0 +1,10 @@
+
+check:
+  stage: check
+  image: golang:1.XX
+  script:
+    - test -z "$(gofmt -l .)"
+    - go vet ./...
+    - go test ./...
+    - go test -race ./...
+

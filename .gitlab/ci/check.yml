@@ -1,7 +1,7 @@
 
 check:
   stage: check
-  image: golang:1.XX
+  image: golang:1.27.5
   script:
     - test -z "$(gofmt -l .)"
     - go vet ./...
